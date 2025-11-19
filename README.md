@@ -32,17 +32,7 @@ The visualization by age group highlights where the majority of the sales revenu
 
 The pivot table combining country and product category reveals important geographic and product-specific performance metrics.
 
-| Country | Accessories (USD) | **Bikes (USD)** | Clothing (USD) | Grand Total (USD) |
-| :--- | :---: | :---: | :---: | :---: |
-| United States | \$5,819,323 | **\$21,551,497** | \$3,443,954 | \$30,814,774 |
-| Australia | \$3,284,787 | **\$20,231,486** | \$1,911,313 | \$25,427,586 |
-| United Kingdom | \$1,951,000 | \$8,184,668 | \$954,338 | \$11,090,006 |
-| Germany | \$1,724,549 | \$7,544,500 | \$713,154 | \$9,982,203 |
-| France | \$1,627,689 | \$7,378,349 | \$841,175 | \$9,847,213 |
-| Canada | \$2,305,298 | \$4,317,696 | \$1,391,542 | \$8,014,536 |
-| **Grand Total** | **\$16,712,646** | **\$69,208,196** | **\$9,255,476** | **\$95,176,318** |
-
-<img width="800" height="223" alt="image" src="https://github.com/user-attachments/assets/c0fa5efc-dcd9-4903-88bb-e32c5d4ce764" />
+<img width="700" height="223" alt="image" src="https://github.com/user-attachments/assets/c0fa5efc-dcd9-4903-88bb-e32c5d4ce764" />
 
 
 <img width="455" height="281" alt="image" src="https://github.com/user-attachments/assets/4bf42451-3f53-4576-8fc7-f574ae14da5d" />
@@ -59,3 +49,5 @@ The raw sales data sheet provides the granular detail needed for building the pi
 * `Country`, `State` (used for geographic analysis).
 * `Product_Category`, `Sub_Category`, `Product` (used for product mix analysis).
 * `Order_Quantity`, `Unit_Cost`, `Unit_Price`, `Profit`, `Cost`, `Revenue` (the measures used in all calculations).
+
+* <img width="546" height="336" alt="image" src="https://github.com/user-attachments/assets/5ff5b56d-32a9-4253-9b77-a00b274c72e4" />
